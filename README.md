@@ -1,1 +1,1 @@
-# muj-prvvni-repositar
+Ahoj světe!
